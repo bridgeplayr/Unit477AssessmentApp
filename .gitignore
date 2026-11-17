@@ -29,3 +29,6 @@ logfile*
 
 # unneeded leftovers
 playerReset.php
+
+# security for embedded passwords
+config.php
